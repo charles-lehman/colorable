@@ -16,7 +16,7 @@
   "license": "MIT",
   "dependencies": {
     "color": "^0.7.3",
-    "lodash": "^3.1.0"
+    "lodash": "^4.17.21"
   },
   "devDependencies": {
     "basscss": "^7.0.0-beta.2",
@@ -28,12 +28,12 @@
     "marked": "^0.3.3",
     "node-libs-browser": "^0.5.2",
     "query-string": "^2.3.0",
-    "react": "^0.13.3",
+    "react": "^19.2.3",
     "react-hsl-sliders": "^2.0.0",
     "react-router": "^0.13.3",
     "static-site-generator-webpack-plugin": "^1.0.0",
     "webpack": "^1.9.10",
-    "webpack-dev-server": "^1.9.0"
+    "webpack-dev-server": "^5.2.2"
   },
   "directories": {
     "test": "test"
